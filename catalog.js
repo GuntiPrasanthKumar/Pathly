@@ -257,5 +257,5 @@ function jobProfile(name,p){
   return {fit,skills,project:p.branch?branchProjects[p.branch]:p.g.project};
 }
 enumerate();
-const normalise=s=>s.toLowerCase().replace(/\./g,"").split(/[^a-z0-9]+/).filter(Boolean);
+const normalise=s=>s.toLowerCase().replace(/\./g,"").split(/[^\p{L}\p{N}\p{M}]+/u).filter(Boolean);
 const searchIndex=new Map();

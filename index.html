@@ -13,6 +13,12 @@
   <link rel="stylesheet" href="planner.css">
   <script src="resources.js" defer></script>
   <script src="catalog.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="i18n/te.js" defer></script>
+  <script src="i18n/hi.js" defer></script>
+  <script src="i18n/ta.js" defer></script>
+  <script src="i18n/kn.js" defer></script>
+  <script src="i18n/ml.js" defer></script>
   <script src="planner.js" defer></script>
   <script src="pdf.js" defer></script>
   <script src="app.js" defer></script>
@@ -23,7 +29,20 @@
   <header class="top"><div class="wrap bar">
     <a class="brand" href="#explore" aria-label="Pathly home"><img src="assets/logo.svg" alt="">Pathly</a>
     <nav id="nav" aria-label="Main navigation"></nav>
-    <button class="help soft" data-action="help"></button>
+    <div class="headerTools">
+      <label class="langPicker" for="langSelect">
+        <span class="langIcon" aria-hidden="true"></span>
+        <select id="langSelect" aria-label="Language">
+          <option value="en" lang="en">English</option>
+          <option value="te" lang="te">తెలుగు</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="ta" lang="ta">தமிழ்</option>
+          <option value="kn" lang="kn">ಕನ್ನಡ</option>
+          <option value="ml" lang="ml">മലയാളം</option>
+        </select>
+      </label>
+      <button class="help soft" data-action="help"></button>
+    </div>
   </div></header>
   <main class="wrap" tabindex="-1" id="main"></main>
   <footer><div class="wrap"><span>Pathly · Career guidance for students in India</span><button data-action="sources">Sources &amp; guidance</button></div></footer>

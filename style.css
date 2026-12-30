@@ -3,7 +3,7 @@
 :root{--ink:#191b37;--text:#575e76;--purple:#6940eb;--deep:#5730d5;--tint:#f1edff;--line:#e5e5f0;--bg:#fafafe;--shadow:0 4px 14px #16164c06,0 2px 4px #29285a04;--tone:#6840e4;--soft:#f1edff;--paint:#ebe4ff;--gap:22px}
 *{box-sizing:border-box}
 html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.52 "DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.52 "DM Sans","Noto Sans Telugu","Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Kannada","Noto Sans Malayalam","Nirmala UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ol{margin:0}
 h1,h2,h3,.resultTitle{font-weight:700;line-height:1.23;letter-spacing:-.04em}
 h1{font-size:clamp(2.1rem,3.3vw,2.9rem)}
@@ -11,19 +11,26 @@ h2{font-size:1.72rem}
 h3,.resultTitle{font-size:1.28rem;letter-spacing:-.03em}
 p{color:var(--text)}
 a{color:inherit;text-decoration:none}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{padding:0;border:0;cursor:pointer;background:none;line-height:inherit}
 a,button{-webkit-tap-highlight-color:transparent}
 button,a,.choice,.result,.illustration img,.pick{transition:background-color .2s,color .2s,box-shadow .2s,border-color .2s,transform .23s}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #8460fa;outline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8460fa;outline-offset:4px}
 main:focus,#modal-title:focus{outline:none}
 svg{flex:none;vertical-align:middle}
 .skip{position:fixed;left:12px;top:-100px;background:white;border-radius:8px;padding:10px 20px;z-index:10}
 .skip:focus{top:12px}
 .wrap{width:min(1180px,90%);margin-inline:auto}
 .top{background:white;border-bottom:1px solid #eaeaf2}
-.bar,.brand,nav,nav a,.soft,.solid,.quick,.help,.save,.sectionTitle,.duration,.step,.segments,.pill,.trailrow,.trail,.under,.detailLink,.under button,.ready,.actions,.backup h3,.search,.popular,footer .wrap,.complete{display:flex;align-items:center}
-.bar{min-height:78px;justify-content:space-between}
+.bar,.brand,nav,nav a,.headerTools,.langPicker,.langIcon,.soft,.solid,.quick,.help,.save,.sectionTitle,.duration,.step,.segments,.pill,.trailrow,.trail,.under,.detailLink,.under button,.ready,.actions,.backup h3,.search,.popular,footer .wrap,.complete{display:flex;align-items:center}
+.bar{min-height:78px;justify-content:space-between;gap:14px}
+.headerTools{gap:10px;flex:none}
+.langPicker{position:relative;border-radius:999px;background:white;border:1px solid #dfdfec;color:#40435e;padding:0 12px 0 11px;min-height:40px;gap:6px;font-weight:700;font-size:.9rem;transition:background-color .2s,color .2s,border-color .2s}
+.langPicker:hover{background:var(--tint);color:var(--deep);border-color:#c9bbfa}
+.langPicker:focus-within{outline:3px solid #8460fa;outline-offset:3px}
+.langIcon{color:var(--purple);pointer-events:none}
+#langSelect{appearance:none;-webkit-appearance:none;border:0;background:transparent;padding:7px 20px 7px 0;margin:0;cursor:pointer;font-weight:700;font-size:.9rem;line-height:1.3;color:inherit;outline:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235730d5' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center}
+#langSelect option{color:var(--ink);background:white;font-weight:600}
 .brand{gap:7px;font-size:1.87rem;line-height:1;letter-spacing:-.065em;font-weight:700}
 .brand img{width:41px;height:41px;margin-left:-3px}
 nav{gap:clamp(25px,3.2vw,52px);align-self:stretch}
@@ -204,6 +211,8 @@ body:has(dialog[open]){overflow:hidden}
   .brand{font-size:1.6rem}
   .brand img{width:36px}
   .help{padding:9px 12px;font-size:.88rem}
+  .langPicker{min-height:38px;padding:0 10px;font-size:.86rem}
+  #langSelect{font-size:.86rem}
   .hero{min-height:210px}
   .heroArt{width:48%;height:90%;top:auto;background-size:100% auto}
   .heroText{width:62%;padding:27px 3.5%}
@@ -225,10 +234,14 @@ body:has(dialog[open]){overflow:hidden}
   .bar{display:grid;grid-template-columns:1fr auto;row-gap:3px;padding-top:10px}
   .brand{font-size:1.55rem;justify-self:start}
   .brand img{width:34px;height:34px}
+  .headerTools{justify-self:end;gap:6px}
+  .langPicker{min-height:36px;padding:0 9px;font-size:.84rem}
+  #langSelect{font-size:.84rem;padding:6px 18px 6px 0}
   nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:6px;height:49px}
-  nav a{font-size:.885rem;gap:5px}
+  nav a{font-size:.86rem;gap:5px;text-align:center;justify-content:center;line-height:1.25}
   nav a svg{width:17px}
   .help{background:transparent;border:0;padding:8px 0;gap:6px}
+  .soft,.solid,.quick,.back{white-space:normal;text-align:center}
   main{padding:19px 0 36px}
   .hero{min-height:195px;align-items:flex-start;border-radius:20px}
   .heroText{padding:24px;width:100%}
@@ -265,6 +278,10 @@ body:has(dialog[open]){overflow:hidden}
   .modalBody{padding:26px 21px}
   .modalBody h2{font-size:1.42rem}
   footer .wrap{gap:8px}
+}
+@media(max-width:640px){
+  .help{width:36px;height:36px;padding:0;border:1px solid #dfdfec;background:white;border-radius:50%}
+  .helpLabel{display:none}
 }
 @media(max-width:580px){
   .hero{min-height:245px}
@@ -334,3 +351,28 @@ body:has(dialog[open]){overflow:hidden}
   @keyframes arrive{from{opacity:.15;transform:translateY(7px)}to{opacity:1;transform:none}}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+html:not([lang="en-IN"]) h1,
+html:not([lang="en-IN"]) h2,
+html:not([lang="en-IN"]) h3,
+html:not([lang="en-IN"]) .resultTitle,
+html:not([lang="en-IN"]) .brand,
+html:not([lang="en-IN"]) nav a,
+html:not([lang="en-IN"]) .choiceText p,
+html:not([lang="en-IN"]) .choiceText h3,
+html:not([lang="en-IN"]) .hero p,
+html:not([lang="en-IN"]) .intro p,
+html:not([lang="en-IN"]) .pageTitle p,
+html:not([lang="en-IN"]) .trailSteps span,
+html:not([lang="en-IN"]) .subjectChoice,
+html:not([lang="en-IN"]) .jobPick{letter-spacing:normal}
+html:not([lang="en-IN"]) h1,
+html:not([lang="en-IN"]) h2,
+html:not([lang="en-IN"]) h3{line-height:1.35}
+html:not([lang="en-IN"]) .hero h1{white-space:normal;line-height:1.28}
+html:not([lang="en-IN"]) .hero h1 span{white-space:normal}
+@media print{
+  .skip,.top,.actions,.jumps,.under,.edit,.exampleBtn,footer,.toast{display:none!important}
+  body{background:white}
+  main{padding:0}
+  .choice,.panel,.result,.stepsGrid li,.studyCard,.jobPanel,.saveArea,.methods,.officialLinks{box-shadow:none;break-inside:avoid}
+}
