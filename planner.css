@@ -1,0 +1,146 @@
+.courseTools,.planHead,.partHead,.methods,.trailSteps,.trailSteps span,.jumps,.jumps button,.edit,.subjectChoice,.jobPick,.category,.studyCard a,.officialLinks h3,.exampleBtn{display:flex;align-items:center}
+.courseTools,.partHead,.planHead,.subjectChoice,.jobPick,.methods{justify-content:space-between;gap:16px}
+.courseTools{margin:16px 0 22px}
+.courseTools .search{flex:1;padding:12px 16px}
+#courseCount{font-weight:700;color:var(--text)}
+.metaNotes{font-size:.91rem;color:var(--tone);font-weight:700;margin-top:14px}
+.planTop{margin:20px 0 0;border-radius:23px 23px 0 0;padding:29px 34px 25px;background:linear-gradient(105deg,#efebff 10%,#e8e3ff);position:relative}
+.planHead h1{font-size:clamp(1.95rem,3vw,2.55rem)}
+.planHead .eyebrow,.jobPanel .eyebrow{font-size:.8rem;letter-spacing:.075em;margin-bottom:7px}
+.planHead .actions{align-self:center}
+.trailSteps{flex-wrap:wrap;gap:9px 0;margin-top:18px}
+.trailSteps span{gap:7px;color:#433370;font-weight:700;letter-spacing:-.01em;font-size:.935rem}
+.trailSteps span svg{color:var(--purple)}
+.trailSteps i{height:2px;width:16px;background:#b8a9e9;margin-inline:11px}
+.jumps{position:sticky;top:0;background:white;min-height:64px;border:1px solid var(--line);border-radius:0 0 18px 18px;box-shadow:var(--shadow);z-index:5;justify-content:space-around}
+.jumps button{justify-content:center;gap:9px;color:var(--text);font-weight:700;align-self:stretch;position:relative;flex:1}
+.jumps button.active,.jumps button:hover{color:var(--purple)}
+.jumps button.active:after{content:"";height:3px;border-radius:4px;bottom:-1px;left:14%;right:14%;background:var(--purple);position:absolute}
+.chunk{padding-top:34px;margin-bottom:10px;scroll-margin-top:45px}
+.chunk h2{font-size:1.69rem}
+#jobBox,#jobDetail{scroll-margin-top:75px}
+.explain{margin-top:8px;max-width:860px}
+.edit{gap:6px;color:var(--deep);font-size:.95rem;font-weight:700}
+.edit:hover{text-decoration:underline}
+.stepsGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:21px 0 0;padding:0;gap:15px;list-style:none}
+.stepsGrid li,.studyCard,.jobPanel,.saveArea,.methods,.officialLinks{background:white;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.stepsGrid li{padding:22px 21px}
+.stepsGrid .ord{display:grid;place-items:center;width:32px;height:32px;font-size:.95rem;font-weight:700;line-height:1;color:var(--deep);background:#eee8ff;border-radius:50%;margin-bottom:15px;flex:none}
+.stepsGrid h3{font-size:1.175rem}
+.stepsGrid p,.studyCard p,.saveArea p,.jobDetail p,.jobTitle p{margin-top:7px;line-height:1.55}
+.stepsGrid .end{border-color:#bfeadb;background:#effbf7}
+.stepsGrid .end .ord{background:#c9f1e2;color:#07634b}
+.stepsGrid li:last-child:nth-child(3n+1){display:flex;align-items:flex-start;grid-column:1/-1;gap:16px}
+.stepsGrid li:last-child:nth-child(3n+1) .ord{margin:0}
+.stepsGrid li:last-child:nth-child(3n+2){grid-column:span 2}
+.exampleBtn{margin-top:16px;font-size:1rem;gap:10px;color:var(--deep);border-radius:12px;padding:15px 18px;background:#f1edff;text-align:left;width:100%}
+.exampleBtn:hover{background:#e8e1ff}
+.exampleBtn strong{margin-right:6px}
+.fake{background:#f0ebff;color:#4e32a4;padding:16px 18px;border-radius:15px;display:grid;gap:7px}
+.answers button[aria-pressed=true]{background:var(--purple);color:white}
+#answer{border-radius:15px;background:#ebf9f4;color:#16624b;padding:14px}
+.methods{margin:20px 0;padding:19px 22px}
+.methods p{font-size:.95rem;margin-top:4px}
+.methods h3{font-size:1.12rem}
+.methods .popular{flex:none}
+.branchGrid{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px}
+.subjectChoice,.jobPick{background:white;border:1px solid #dfdfed;text-align:left;border-radius:13px;padding:14px 17px;gap:5px;font-weight:700;line-height:1.42;letter-spacing:-.012em}
+.jobPick{display:flex;width:100%;margin-top:7px;padding:10px 13px;min-height:44px;font-size:.945rem}
+.subjectChoice:hover,.jobPick:hover,.subjectChoice[aria-pressed=true],.jobPick[aria-pressed=true]{border-color:#8c69f8;background:#f3efff;color:var(--deep)}
+.subjectChoice[aria-pressed=true]{background:var(--purple);color:white;border-color:transparent}
+#extraBranches summary{cursor:pointer;font-weight:700;color:var(--deep);margin:15px 0;font-size:.94rem;width:fit-content}
+.jobTitle{margin:24px 0 16px}
+.jobTitle h3{font-size:1.33rem}
+.jobPanel{display:grid;grid-template-columns:minmax(290px, .95fr) 1.35fr;padding:25px;gap:26px}
+.jobPick small{background:#dff7ec;color:#036344;border-radius:6px;font-size:.795rem;padding:3px 7px;white-space:nowrap}
+.jobDetail{padding:25px 28px;border-radius:16px;background:linear-gradient(135deg,#f6f3ff,#f3f5ff);height:100%}
+.jobDetail h3{font-size:1.48rem}
+.jobDetail h4{letter-spacing:-.015em;font-size:1.02rem;margin:20px 0 0}
+.jobDetail p{color:#444a63}
+.jobDetail .textLink{margin-top:22px}
+.qualification,.saveMoney{color:#5c6279;font-size:.92rem;margin-top:11px}
+.studyBlock{margin-top:24px}
+.studyGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:15px}
+.studyGrid.duo{grid-template-columns:1fr 1fr}
+.studyCard{padding:22px}
+.studyCard.first{background:#f2fcf8;border-color:#c3ecde}
+.category{font-size:.91rem;gap:7px;font-weight:700;color:#00745c;margin-bottom:12px}
+.yt .category{color:#b63639}
+.paid .category{color:#8a4d10}
+.studyCard a{color:var(--deep);margin:10px 0 0;gap:9px;font-weight:700;justify-content:space-between}
+.studyCard a:hover{text-decoration:underline}
+.studyCard a+a{border-top:1px solid var(--line);padding-top:9px}
+.studyCard p{font-size:.98rem}
+.officialLinks{margin-top:20px;padding:21px 23px}
+.officialLinks h3{font-size:1.17rem;gap:8px}
+.officialLinks svg{color:var(--purple)}
+.saveArea{display:grid;margin-top:18px;grid-template-columns:1.3fr 1fr;padding:26px;gap:28px}
+.personal{padding:24px;background:#f0edff;border-radius:15px}
+.personal .actions{margin-top:20px;flex-wrap:wrap}
+.officeIcon{color:var(--deep);margin-bottom:11px}
+#jobCaption{color:var(--deep);font-weight:700}
+.backLine{padding:17px 21px;margin-top:16px;color:#664618;border:1px solid #f1e3c4;background:#fff8eb;border-radius:14px}
+.backLine b{margin-right:8px}
+@media(max-width:960px){
+  .stepsGrid{grid-template-columns:1fr 1fr}
+  .stepsGrid li:last-child:nth-child(n){grid-column:auto;display:block}
+  .stepsGrid li:last-child:nth-child(n) .ord{margin-bottom:14px}
+  .stepsGrid li:last-child:nth-child(odd){grid-column:span 2}
+  .planHead,.methods{align-items:flex-start;flex-direction:column}
+  .planHead .actions{align-self:flex-start}
+  .subjectChoice{padding:13px;font-size:.94rem}
+  .jobPanel,.saveArea{padding:18px;gap:16px}
+  .studyGrid{grid-template-columns:1fr 1fr}
+  .studyCard.paid{grid-column:1/-1}
+  .jumps button{font-size:.92rem}
+  .jumps button svg{display:none}
+  .jobDetail{padding:21px}
+}
+@media(max-width:760px){
+  .courseTools{flex-direction:column;align-items:stretch;gap:8px}
+  .courseTools .search{flex-basis:auto}
+  #courseCount{font-size:.9rem}
+  .partHead{flex-wrap:wrap;gap:9px}
+  .planTop{padding:20px;border-radius:18px 18px 0 0}
+  .planHead h1{font-size:1.75rem}
+  .planHead .actions{flex-wrap:wrap;gap:8px}
+  .trailSteps{gap:7px;flex-wrap:wrap}
+  .trailSteps span{font-size:.85rem;gap:4px}
+  .trailSteps i{width:9px;margin-inline:0}
+  .trailSteps svg{display:none}
+  .chunk{padding-top:24px;scroll-margin-top:42px}
+  .chunk h2{font-size:1.41rem}
+  .jumps{min-height:54px}
+  .jumps button{font-size:.85rem;line-height:1.2;padding:6px 3px}
+  .jumps button:first-child{flex:.7}
+  .jumps button:last-child{flex:.95}
+  .stepsGrid,.studyGrid,.studyGrid.duo,.jobPanel,.saveArea,.jobOptions{grid-template-columns:1fr}
+  .stepsGrid{gap:10px;margin-top:15px}
+  .stepsGrid li:nth-child(n),.stepsGrid li:last-child:nth-child(n){grid-column:auto;display:flex;align-items:flex-start;gap:12px;padding:16px}
+  .stepsGrid .ord{width:28px;height:28px;font-size:.89rem}
+  .stepsGrid h3{font-size:1.12rem}
+  .stepsGrid p{margin-top:6px}
+  .exampleBtn strong{display:block}
+  .branchGrid{grid-template-columns:1fr 1fr;gap:8px}
+  .subjectChoice{padding:12px 10px;font-size:.9rem}
+  .subjectChoice svg{width:15px}
+  .jobTitle{margin-top:16px}
+  .jobTitle h3{font-size:1.22rem}
+  .jobDetail,.personal{padding:17px}
+  .jobPanel,.saveArea,.methods,.officialLinks,.studyCard{padding:16px}
+  .personal button{flex:1}
+  .jobDetail h3{font-size:1.25rem}
+  .studyGrid{gap:12px}
+  .studyBlock h3{font-size:1.15rem}
+  .methods .pill{padding-inline:11px}
+}
+@media(max-width:380px){
+  .planTop{padding:16px 13px}
+  .actions button{font-size:.82rem;gap:4px;padding:10px 9px}
+  .jumps button{font-size:.8rem}
+  .stepsGrid li:nth-child(n){padding:13px;gap:9px}
+  .subjectChoice{overflow-wrap:anywhere}
+}
+.workPlan{padding:18px 23px;margin-top:14px;border-radius:16px;background:#eeebff}
+.workPlan h3{font-size:1.09rem;color:#5132b4}
+.workPlan p{margin-top:5px;color:#403c64}
